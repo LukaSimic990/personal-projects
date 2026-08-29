@@ -1,1 +1,0 @@
-Forecasting retail/grocery demand using SQL for data aggregation and feature engineering, and Python for modeling. Built to demonstrate applied data science skills relevant to e-commerce and inventory planning.
